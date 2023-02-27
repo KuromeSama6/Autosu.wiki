@@ -7,4 +7,4 @@
 6. Click on a beatmap and a difficulty next to it. The wide box below it should now show. Click "Initialize Autosu!" to confirm song selection and proceed to the autopilot screen.
 
 ## User Data
-User data is saved in in ./userdata, relative to the Autosu! directory. User data is serialized in raw bytes. Attempts to modify save files may result in the file being corrupt.
+User data is saved in in `./userdata`, relative to the Autosu! directory. User data is serialized in raw bytes. Attempts to modify save files may result in the file being corrupt.
