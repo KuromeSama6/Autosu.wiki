@@ -1,6 +1,6 @@
 ## Beatmap selection and related
 
-> Why did some Beatmaps unable to load?
+> Why are some Beatmaps unable to be loaded?
 
 These beatmaps may be corrupt, is using an ancient file format, or is made by a user and is not fully validated. Some custom beatmaps made by users may not be able to load due to missing parameters.
 
@@ -21,3 +21,9 @@ Check the following items in order:
 
 Autopilot just disengaged and you did not suppress the warning. Open the autopilot panel, find a flashing `A/P P/RST` annunciator and press it once to suppress it.
 
+> Autopilot disengages noisily with flashing lights. What does this mean?
+
+It could be one of the following:
+- If the `MNAV DESYNC` annunciator is flashing, this means that the system clock fails to keep up with mouse movement instructions. Mouse movements (positions) in the mouse movement queue (`List<Vector2> Autopilot.mouseMoveQueue`) should take no more than 1 millisecond to execute. If the queue is not cleared before node judgement time and the key is pressed, it will be forcibly cleared. `MNAV DESYNC` turns when control is switched to keyboard there are more than 60 unexecuted movements left in the queue. This disengages autopilot immediately.
+- If the `HNAV FAULT` annunciator is flashing, this means that the mouse is not at its destination at judgement time. This could mean that the mouse movement queue is not cleared. If there are more than 1 unexecuted movement in the queue, the `HNAV FAULT` annunciator is turned on. If there are more than 3, autopilot disenagages.
+- Otherwise, you have press the disengagement key (END) and caused autopilot to disengage.
