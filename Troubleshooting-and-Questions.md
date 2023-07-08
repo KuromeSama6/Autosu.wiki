@@ -15,7 +15,7 @@ No. Just click on `Reload All Beatmaps From File` button below the filter input 
 Check the following items in order:
 - Autopilot panel - `MNAV` button is enabled;
 - There were no antivirus popups of any kind regarding Autosu!. Some antiviruses (Nortan is known to block Autosu!) may block programmatic mouse movements. If so, add whitelist to Autosu!. You do not need to disable the entire antivirus.
-- If non of these options work, restart Autosu! and try again.
+- If non of these options work, restart Autosu! and try again. Mouse and keyboard hooks may fail to load on the first run of Autosu! and will work after restart. This is a known problem waiting to be fixed.
 
 > When I press `CMD` to arm Autopilot!, nothing happens. The indicator below the button does not turn on.
 
