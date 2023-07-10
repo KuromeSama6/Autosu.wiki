@@ -2,7 +2,7 @@
 
 > Why are some Beatmaps unable to be loaded?
 
-These beatmaps may be corrupt, is using an ancient file format, or is made by a user and is not fully validated. Some custom beatmaps made by users may not be able to load due to missing parameters.
+These beatmaps may be corrupt, are using an ancient file format, or are made by a user and is not fully validated. Some custom beatmaps made by users may not be able to load due to missing parameters.
 
 > If I install a new beatmap, do I have to restart the entire app?
 
