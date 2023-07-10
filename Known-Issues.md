@@ -6,4 +6,4 @@ When completing a perfect circle slider that has an angle of more than 180 degre
 
 **Beizer Curve Pathing Error**
 
-There is an error when computing the path to take for beizer curves - sliders with smooth turns or extremely long sliders (See the one at the end of *Chandelier by King* (#751785) for an example).
+There is an error when computing the path to take for beizer curves - sliders with smooth turns or extremely long sliders (See the one at the end of *Chandelier* by King (#751785) for an example).
